@@ -1,3 +1,12 @@
+> **Project archived**
+>
+> I started Hegira to build an all-in-one framework for Rust, and I learned a lot along
+> the way. With the announcement of Laravel for Rust, I’ve decided to archive Hegira
+> and put my energy into supporting existing projects in the Rust ecosystem.
+> [Laravel for Rust on GitHub](https://github.com/laravel/rust)
+>
+> Thanks for everything!
+
 <p align="center">
   <img src="assets/branding/hegira-logo.png" width="320" alt="Hegira logo">
 </p>
